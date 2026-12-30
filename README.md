@@ -1,1 +1,0 @@
-# esppd-sman7tangsel
